@@ -1,0 +1,6 @@
+{
+  "name": "Foldways",
+  "description": "Enhanced 3D folding maze puzzle with Tri-Rune keys, analog virtual joystick, keyboard shortcuts, local progress saving, bug fixes, and downloadable standalone HTML.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
